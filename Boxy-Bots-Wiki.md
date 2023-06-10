@@ -12,15 +12,24 @@ There are two basic attacks: one punch to the left, and one punch to the right. 
 In addition to the two basic attacks and the two defensive moves, each character is capable of two ***effects***, which are defined by the character choosing at the beginning of the game.
 
 ### Controls
-Each player have four directional buttons (likely WASD or D-pad), two attack button, two defense buttons and two effect buttons.
+Each player have four directional buttons (below in white), two attack button (in yellow), two defense buttons (in blue) and two effect buttons (in red).
+
+_Two players setup on a keyboard:_
+
+![keyboard-controls-x3](https://github.com/BarryCap/BoxyBots/assets/63713811/528fbc28-ebd2-4bc0-ac2c-debf5d23ae44)
+
+_Two players setup with controllers:_
+
+![controller-controls-x3](https://github.com/BarryCap/BoxyBots/assets/63713811/befaf580-dafa-4b93-8a27-c59cd477c094)
+![controller-controls-x3](https://github.com/BarryCap/BoxyBots/assets/63713811/befaf580-dafa-4b93-8a27-c59cd477c094)
 
 ### Characters
 Before beginning a fight, each player can chose between different characters, which are defined by their color, their ***effects*** and their ***abilities*** (not all characters have abilities).
 
 #### Base (default character)
-| Characteristic | Value          | Duration | Refresh time | Damage | Description |
-| -------------- | -------------- | -------- | ------------ | ------ | ----------- |
-| Color          | #fff           |          |              |        | White       |
+| Characteristic | Value          | Description |
+| -------------- | -------------- | ----------- |
+| Color          | #fff           | White       |
 
 #### Ninja
 | Characteristic | Value          | Duration | Refresh time | Damage | Description |
