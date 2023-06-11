@@ -34,5 +34,6 @@ Before beginning a fight, each player can chose between different characters, wh
 | Ability 1      | fire resistance |     |              |        | Fire damages on this character are reduced by 50% and the character cannot be set on fire<sup>2</sup> |
 | Ability 2      | fear of water   |     |              |        | When the character stand on water it is dealt 1 damage per second |
 
-###### <sup>1</sup>Activated instantaneously, but can take some time to reach the opponent.
-###### <sup>2</sup>When on fire, a character is dealt 2 damage per second during 8 second. Can be canceled by walking into water.
+_<sup>1</sup>Activated instantaneously, but can take some time to reach the opponent._
+
+_<sup>2</sup>When on fire, a character is dealt 2 damage per second during 8 second. Can be canceled by walking into water._
