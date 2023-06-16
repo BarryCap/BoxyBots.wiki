@@ -9,10 +9,10 @@ When two players are in front of each other in side to side cells, they can punc
 ### Attacks
 There are two basic attacks: one punch to the left, and one punch to the right. They behave along the same axis as a character’s view and can be blocked by an opponent’s left or right arm defense.
 
-In addition to the two basic attacks and the two defensive moves, each character is capable of two ***effects***, which are defined by the character choosing at the beginning of the game.
+In addition to the two punches and the two defenses, each character (except for the default character) is capable of two ***effects***, which are defined by the character choosing at the beginning of the game.
 
 ### Controls
-Each player have four directional buttons (below in white), two attack button (in yellow), two defense buttons (in blue) and two effect buttons (in red).
+Each player have four directional buttons (below in white), two punch button (in yellow), two defense buttons (in blue) and two effect buttons (in red).
 
 _Two players setup on a keyboard:_
 
